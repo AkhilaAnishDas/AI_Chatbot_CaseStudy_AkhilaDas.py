@@ -1,2 +1,0 @@
-User: tell me about python
-Bot: I'm not sure about that. Can you ask something else?
