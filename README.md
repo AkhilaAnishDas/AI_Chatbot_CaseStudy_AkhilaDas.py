@@ -64,8 +64,7 @@ The modular approach ensures that changes to the knowledge base or chatbot logic
 **GitHub Repository:**
 [https://github.com/AkhilaAnishDas/AI_Chatbot_CaseStudy_AkhilaDas.py](https://github.com/AkhilaAnishDas/AI_Chatbot_CaseStudy_AkhilaDas.py)
 
-*(Snapshots such as terminal output and sample conversations can be included here if required.)*
-
+[AkhilaPythonCaseStudy.pdf](AkhilaPythonCaseStudy.pdf)
 ---
 
 ## Case Study Results and Conclusion
