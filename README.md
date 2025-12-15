@@ -6,7 +6,7 @@ This case study focuses on the design and development of a **Python-based AI Cha
 
 ---
 
-## Problem Statement / Case Background (Abstract)
+## Case Background (Abstract)
 
 With the increasing demand for automation and instant digital assistance, chatbots have become an essential component of modern applications. Many beginners struggle to understand how chatbots work internally beyond using third-party APIs. This case study addresses that gap by presenting a **simple, self-contained chatbot system built purely in Python**, without relying on heavy external AI frameworks. The goal is to demonstrate the fundamentals of chatbot logic, response handling, and conversation flow.
 
@@ -25,7 +25,7 @@ The system is designed using a **modular architecture**, separating the chatbot 
 
 ---
 
-## Methods & Algorithms Technology Applied in the Problem Statement / Case Study
+## Methods & Algorithms Technology Applied in the Problem Statement
 
 The chatbot implementation uses the following methods and technologies:
 
@@ -49,7 +49,7 @@ The chatbot implementation uses the following methods and technologies:
 
 ---
 
-## Problem Statement / Case Study Implementation Details and Snapshots
+## Case Study Implementation Details and Snapshots
 
 The project is implemented using multiple Python files, each with a specific responsibility:
 
@@ -68,7 +68,7 @@ The modular approach ensures that changes to the knowledge base or chatbot logic
 
 ---
 
-## Problem Statement / Case Study Results and Conclusion
+## Case Study Results and Conclusion
 
 The chatbot successfully responds to user queries based on the predefined knowledge base and demonstrates the basic working of a conversational agent. The project achieves its objective of explaining chatbot fundamentals using Python. While the chatbot does not use advanced NLP or machine learning techniques, it serves as a strong foundation for further enhancements such as:
 
